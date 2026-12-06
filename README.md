@@ -84,8 +84,8 @@ I'm **Irshad Ali** — a systems programmer and architect obsessed with **low-la
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| 🌐 **[aequora-site](https://github.com/irshadali5/aequora-site)** | Technical portal with 36 system architecture specs, 66-crate API matrix, and interactive protocol simulator. | Architecture · Specs · Protocol Sim |
-| 🏗️ **[forgeyard-old](https://github.com/irshadali5/forgeyard-old)** | Cloud-native distributed build, CI/CD orchestration, and codebase intelligence engine. | Rust · Distributed Systems · CI/CD |
+| 🌐 **[dev](https://github.com/irshadali5/dev)** | A self-hostable personal publishing platform compiled into a single binary with **`unsafe_code = "forbid"`**. | Combines **Leptos (SSR + WASM hydration)**, **Axum**, **Stoolap** (embedded MVCC SQL), and **Tantivy** (full-text search) — plus built-in RSS/Atom/JSON feeds, dynamic OpenGraph generation, Argon2 + Passkeys/WebAuthn auth, and interactive `/tools` (Rust runner, SLA calculator, Raft quorum planner). |
+| 🏗️ **[forgeyard](https://github.com/irshadlab/forgeyard)** | Cloud-native distributed build, CI/CD orchestration, and codebase intelligence engine. | Rust · Distributed Systems · CI/CD |
 | 📄 **[siarpdf](https://github.com/irshadali5/siarpdf)** | Pure-Rust, grep-like command-line tool for searching text-bearing PDF files. | Rust · CLI · Search |
 | 🌙 **[night](https://github.com/irshadali5/night)** | Experimental systems & tooling exploration written in Rust. | Rust · Systems |
 
