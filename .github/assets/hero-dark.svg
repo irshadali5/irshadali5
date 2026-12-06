@@ -210,7 +210,7 @@
       <text x="96" y="228" fill="#E2E8F0">Building <tspan fill="#34D399" font-weight="600">MVCC SQL engines</tspan>, <tspan fill="#22D3EE" font-weight="600">Raft clusters</tspan> &amp; <tspan fill="#F472B6" font-weight="600">zero-copy io_uring</tspan> proxies</text>
 
       <text x="76" y="256" fill="#A78BFA">❯</text>
-      <text x="96" y="256" fill="#CBD5E1">Core Stack: <tspan fill="#FFFFFF">Rust (unsafe_code=forbid)</tspan> · <tspan fill="#FFFFFF">C++20</tspan> · <tspan fill="#FFFFFF">Go</tspan> · <tspan fill="#FFFFFF">WASM/WASI</tspan> · <tspan fill="#FFFFFF">K8s</tspan></text>
+      <text x="96" y="256" fill="#CBD5E1">Core Stack: <tspan fill="#FFFFFF">Rust (unsafe_code=forbid)</tspan> · <tspan fill="#FFFFFF">C++20</tspan> · <tspan fill="#FFFFFF">WASM/WASI</tspan> · <tspan fill="#FFFFFF">Pingap</tspan> · <tspan fill="#FFFFFF">Kiri</tspan></text>
     </g>
 
     <!-- Tech & Anime Pills -->

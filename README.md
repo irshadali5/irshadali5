@@ -43,7 +43,8 @@ I'm **Irshad Ali** — a systems programmer and architect obsessed with **low-la
 
 <br />
 
-- **[dev / irshadali.org](https://github.com/irshadali5/dev)** — My personal portfolio, technical blog, and digital library built in 100% safe Rust (Leptos SSR + WASM hydration, Axum, Stoolap MVCC SQL, and Tantivy search).
+- **[irshadlab/siar](https://github.com/irshadlab/siar)** — Zero-infrastructure, multi-transport, offline-first decentralized messaging and delay-tolerant networking (DTN) with Loopix mixnet &amp; Sphinx packets in pure Rust.
+- **[irshadlab/aequora](https://github.com/irshadlab/aequora)** — Database-neutral, server-authoritative, local-first synchronization engine written in Rust.
 - **[aequora-site](https://github.com/irshadali5/aequora-site)** — Technical portal, 36 system architecture specifications, 66-crate API matrix, and interactive protocol simulator for Aequora Sync.
 - **[siarpdf](https://github.com/irshadali5/siarpdf)** — Pure-Rust, grep-like CLI for fast full-text searching across PDF documents.
 
@@ -65,26 +66,28 @@ I'm **Irshad Ali** — a systems programmer and architect obsessed with **low-la
 
 ## 🚀 Featured Work
 
-### 🦀 [irshadali5/dev](https://github.com/irshadali5/dev) — Safe-Rust Portfolio, Blog & Books Platform
+### 🛰️ [irshadlab/siar](https://github.com/irshadlab/siar) — Survivable Identity & Autonomous Routing
 
-> A self-hostable personal publishing platform compiled into a single binary with **`unsafe_code = "forbid"`**.
-> Combines **Leptos (SSR + WASM hydration)**, **Axum**, **Stoolap** (embedded MVCC SQL), and **Tantivy** (full-text search) — plus built-in RSS/Atom/JSON feeds, dynamic OpenGraph generation, Argon2 + Passkeys/WebAuthn auth, and interactive `/tools` (Rust runner, SLA calculator, Raft quorum planner).
+> A reusable, zero-infrastructure, multi-transport, offline-first decentralized messaging and **delay-tolerant networking (DTN)** platform written in **pure Rust**.
+> Built for censorship- and partition-resilient communication over **BLE, Wi-Fi Direct, and Wi-Fi Aware**, with **MLS** encryption and anonymity powered by **Loopix mixnet**, **Sphinx packets**, and the **Nym network**.
 >
-> `Rust` · `Leptos` · `Axum` · `Tokio` · `Stoolap` · `Tantivy` · `WebAssembly` · `Pingap`
+> `Rust` · `DTN` · `Mixnet (Loopix / Nym)` · `Sphinx` · `MLS` · `P2P Mesh` · `BLE / Wi-Fi Direct`
+
+### 🔄 [irshadlab/aequora](https://github.com/irshadlab/aequora) — Local-First Synchronization Engine
+
+> A **database-neutral, server-authoritative, local-first synchronization engine** written in **Rust**.
+> Synchronizes **typed domain operations and authoritative state transitions** across clients and servers — rather than raw SQL, database pages, or vendor-specific write-ahead logs.
+>
+> `Rust` · `Local-First` · `Sync Engine` · `Postgres` · `Authoritative State`
 
 <br />
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| 🌐 **[aequora-site](https://github.com/irshadali5/aequora-site)** | Technical portal with 36 system architecture specs, 66-crate API matrix, and interactive protocol simulator. | JavaScript · Architecture · Specs |
+| 🌐 **[aequora-site](https://github.com/irshadali5/aequora-site)** | Technical portal with 36 system architecture specs, 66-crate API matrix, and interactive protocol simulator. | Architecture · Specs · Protocol Sim |
 | 🏗️ **[forgeyard-old](https://github.com/irshadali5/forgeyard-old)** | Cloud-native distributed build, CI/CD orchestration, and codebase intelligence engine. | Rust · Distributed Systems · CI/CD |
 | 📄 **[siarpdf](https://github.com/irshadali5/siarpdf)** | Pure-Rust, grep-like command-line tool for searching text-bearing PDF files. | Rust · CLI · Search |
 | 🌙 **[night](https://github.com/irshadali5/night)** | Experimental systems & tooling exploration written in Rust. | Rust · Systems |
-| 🗄️ **[Stoolap](https://irshadali.org/tools)** | Embedded ACID MVCC SQL engine with slotted-page B+ trees & WAL group commit (`720k` reads/s, `p99 < 42μs`). | Rust · MVCC · B+ Tree · WAL |
-| 🏛️ **Raft-KV** | Linearizable distributed KV store on Tokio + Tonic gRPC with joint consensus & read leases (`480k` reads/s). | Rust · Raft · Tokio · gRPC |
-| 🚀 **AeroProxy** | Zero-copy L7 reverse proxy using Linux `io_uring` SQPOLL, kernel `splice`, and SIMD parsers (`1.85M` RPS). | Rust · `io_uring` · SIMD · Linux |
-| 🧬 **VectorSIMD** | Concurrent HNSW vector search engine with AVX-512/NEON distance kernels & SQ8 (`99.4%` Recall@10 @ `85k` QPS). | Rust · HNSW · AVX-512 · AI Infra |
-| 🔒 **WasmEdge** | Serverless WASM/WASI sandbox runtime with AOT pooling and fuel metering (`<280μs` cold start). | Rust · WebAssembly · WASI |
 
 ---
 
@@ -92,18 +95,16 @@ I'm **Irshad Ali** — a systems programmer and architect obsessed with **low-la
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,cpp,go,ts,wasm,linux,postgres,redis&theme=dark" alt="Core: Rust, C++, Go, TypeScript, WebAssembly, Linux, PostgreSQL, Redis" />
-<br />
-<img src="https://skillicons.dev/icons?i=kafka,docker,kubernetes,aws,nginx,prometheus,grafana,githubactions&theme=dark" alt="Infra & Observability: Kafka, Docker, Kubernetes, AWS, Nginx, Prometheus, Grafana, GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=rust,cpp,wasm,linux,postgres,sqlite,git,githubactions&theme=dark" alt="Core: Rust, C++, WebAssembly, Linux, PostgreSQL, SQLite, Git, GitHub Actions" />
 
 </div>
 
 | Domain | Technologies & Practices |
 | :-- | :-- |
-| **Languages & Core** | Rust (`unsafe_code = forbid`), C++20 / C, Go, SQL, WebAssembly / WASI, TypeScript |
-| **Distributed Systems & Storage** | Stoolap (Embedded MVCC), Raft Consensus, PostgreSQL, Kafka (CQRS / Outbox), Redis, Tantivy |
-| **Networking & Performance** | Linux `io_uring` & `epoll`, Zero-Copy TCP Splicing, SIMD (AVX-512 / NEON), gRPC / Tonic, Tokio |
-| **Cloud, DevOps & Security** | Kubernetes (CKA), AWS (Solutions Architect Pro), eBPF, Argon2, WebAuthn / Passkeys, Prometheus & Grafana |
+| **Languages & Core** | Rust (`unsafe_code = forbid`), C++20 / C, SQL, WebAssembly / WASI |
+| **Distributed Systems & Storage** | Stoolap (Embedded MVCC), LuxDB, KiviDB, PostgreSQL, Raft Consensus, Tantivy |
+| **Networking & Performance** | Pingap (Pingora Reverse Proxy), Linux `io_uring` & `epoll`, Zero-Copy TCP Splicing, SIMD (AVX-512 / NEON), gRPC / Tonic, Tokio |
+| **Systems, Containers & Security** | Kiri (Rust Container Runtime), Linux eBPF, Argon2, WebAuthn / Passkeys, MLS / Sphinx / Mixnet |
 
 ---
 
