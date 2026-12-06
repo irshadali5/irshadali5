@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <title id="title">Irshad Ali — Systems Architect &amp; AI Infrastructure Engineer</title>
+  <desc id="desc">Cyberpunk anime themed GitHub profile banner for Irshad Ali, specializing in Rust, C++, distributed systems, database engines, and Linux networking.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070F"/>
+      <stop offset="0.52" stop-color="#0D0B1F"/>
+      <stop offset="1" stop-color="#04161F"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#34D399"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        values="-0.35 0; 0.35 0; -0.35 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#E0E7FF"/>
+      <stop offset="1" stop-color="#A5F3FC"/>
+    </linearGradient>
+
+    <linearGradient id="visorGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+
+    <linearGradient id="bladeGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.1"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <linearGradient id="hoodGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="0.5" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+
+    <radialGradient id="auraA">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraB">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraEmerald">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#22D3EE" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="26" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="strongGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="round"><rect width="1280" height="400" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <!-- Base & Grid -->
+    <rect width="1280" height="400" fill="url(#bg)"/>
+    <rect width="1280" height="400" fill="url(#grid)"/>
+    <rect width="1280" height="400" fill="url(#scanlines)"/>
+
+    <!-- Animated Aura Orbs -->
+    <circle cx="140" cy="50" r="310" fill="url(#auraA)">
+      <animate attributeName="r" values="300;345;300" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="210" r="310" fill="url(#auraB)">
+      <animate attributeName="r" values="290;340;290" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="380" r="220" fill="url(#auraEmerald)">
+      <animate attributeName="r" values="210;255;210" dur="15s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Perspective Cyber Horizon Lines (Right) -->
+    <g stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1">
+      <line x1="680" y1="320" x2="1280" y2="320"/>
+      <line x1="620" y1="350" x2="1280" y2="350"/>
+      <line x1="560" y1="380" x2="1280" y2="380"/>
+      <line x1="980" y1="260" x2="720" y2="400"/>
+      <line x1="1030" y1="260" x2="900" y2="400"/>
+      <line x1="1080" y1="260" x2="1080" y2="400"/>
+      <line x1="1130" y1="260" x2="1260" y2="400"/>
+    </g>
+
+    <!-- Anime Cyber-HUD Ring Behind Character -->
+    <g transform="translate(1055 205)">
+      <circle r="138" fill="none" stroke="#7C3AED" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="10 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="116" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="42 14 8 14">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="92" fill="none" stroke="#34D399" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 6"/>
+    </g>
+
+    <!-- Anime Shadow-Monarch / Cyber-Ronin Silhouette -->
+    <g transform="translate(915 44)">
+      <!-- Energy Katana / Data Blade -->
+      <path d="M235 288 L335 32 L342 35 L245 294 Z" fill="url(#bladeGrad)" filter="url(#strongGlow)" opacity="0.92"/>
+      <path d="M224 286 L254 298" stroke="#A78BFA" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Flowing Shadow Cloak / Scarf -->
+      <path d="M98 205 C62 238, 22 252, -8 248 C28 270, 74 276, 114 258 L138 356 L228 356 L236 254 C258 260, 286 250, 304 232 C276 230, 250 218, 226 196 Z"
+            fill="url(#hoodGrad)" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1.5"/>
+
+      <!-- Jacket Collar & Tech Shoulder Plates -->
+      <path d="M104 198 L136 164 L198 164 L232 198 L216 252 L118 252 Z"
+            fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1.2"/>
+      <path d="M138 172 L168 206 L198 172" fill="none" stroke="#A78BFA" stroke-width="2" stroke-opacity="0.8"/>
+
+      <!-- Hood & Hair Silhouette -->
+      <path d="M114 148 C110 88, 138 42, 174 42 C210 42, 232 82, 226 146 L210 170 L128 170 Z"
+            fill="#090D1A" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1.5"/>
+      <!-- Spiky Anime Bangs -->
+      <path d="M128 106 L142 74 L152 104 L168 68 L178 104 L196 78 L206 108 L218 92 L214 124 L132 124 Z"
+            fill="#05070F"/>
+
+      <!-- Glowing Cyber Visor / Solo-Leveling Eyes -->
+      <g filter="url(#glow)">
+        <path d="M142 122 L166 126 L162 132 L144 129 Z" fill="url(#visorGrad)">
+          <animate attributeName="opacity" values="0.85;1;0.85" dur="2.8s" repeatCount="indefinite"/>
+        </path>
+        <path d="M198 122 L174 126 L178 132 L196 129 Z" fill="url(#visorGrad)">
+          <animate attributeName="opacity" values="0.85;1;0.85" dur="2.8s" repeatCount="indefinite"/>
+        </path>
+        <!-- Eye Aura Trail -->
+        <path d="M196 126 Q226 120 250 106" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-opacity="0.75"/>
+      </g>
+
+      <!-- Floating Katakana / System HUD Tag -->
+      <g transform="translate(18 42)">
+        <rect x="0" y="0" width="154" height="26" rx="6" fill="#0B1120" fill-opacity="0.85" stroke="#22D3EE" stroke-opacity="0.45"/>
+        <text x="12" y="17" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" fill="#22D3EE" letter-spacing="0.8">SYS // 影のアーキテクト</text>
+      </g>
+    </g>
+
+    <!-- Floating Neon Particles -->
+    <g fill="#22D3EE" filter="url(#glow)">
+      <circle cx="880" cy="110" r="2.2" opacity="0.8">
+        <animate attributeName="cy" values="110;85;110" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1210" cy="155" r="2" fill="#A78BFA" opacity="0.85">
+        <animate attributeName="cy" values="155;130;155" dur="6.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="940" cy="320" r="2" fill="#34D399" opacity="0.75">
+        <animate attributeName="cy" values="320;295;320" dur="4.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1175" cy="295" r="2.5" fill="#22D3EE" opacity="0.7">
+        <animate attributeName="cy" values="295;268;295" dur="5.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Main Glassmorphic Terminal Card (Left) -->
+    <g filter="url(#soft)">
+      <rect x="44" y="42" width="760" height="316" rx="22" fill="#0A0F1E" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.2"/>
+    </g>
+    <!-- Top Accent Bar -->
+    <rect x="44" y="42" width="760" height="3.5" rx="2" fill="url(#accent)"/>
+
+    <!-- Window Dots & Terminal Header -->
+    <circle cx="76" cy="74" r="5.5" fill="#F43F5E" opacity="0.9"/>
+    <circle cx="96" cy="74" r="5.5" fill="#F59E0B" opacity="0.9"/>
+    <circle cx="116" cy="74" r="5.5" fill="#10B981" opacity="0.9"/>
+    <text x="138" y="78" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" fill="#94A3B8" letter-spacing="0.4">irshad@hyperion:~/systems — zsh</text>
+
+    <!-- Live Status Pill -->
+    <g transform="translate(566 60)">
+      <rect width="212" height="26" rx="13" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45"/>
+      <circle cx="16" cy="13" r="4" fill="#34D399" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="28" y="17" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="600" fill="#A7F3D0">LEVEL 99 · SYSTEMS ONLINE</text>
+    </g>
+
+    <!-- Name & Role -->
+    <text x="74" y="146" font-size="52" font-weight="800" fill="url(#nameFill)" letter-spacing="-1.2">Irshad Ali</text>
+    <text x="76" y="178" font-family="JetBrains Mono, ui-monospace, monospace" font-size="16" font-weight="600" fill="#22D3EE">
+      Systems Architect · Rust &amp; C++ · Distributed Storage &amp; AI Infra
+    </text>
+
+    <!-- Divider -->
+    <line x1="76" y1="198" x2="774" y2="198" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+    <!-- Terminal Spec Lines -->
+    <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5">
+      <text x="76" y="228" fill="#A78BFA">❯</text>
+      <text x="96" y="228" fill="#E2E8F0">Building <tspan fill="#34D399" font-weight="600">MVCC SQL engines</tspan>, <tspan fill="#22D3EE" font-weight="600">Raft clusters</tspan> &amp; <tspan fill="#F472B6" font-weight="600">zero-copy io_uring</tspan> proxies</text>
+
+      <text x="76" y="256" fill="#A78BFA">❯</text>
+      <text x="96" y="256" fill="#CBD5E1">Core Stack: <tspan fill="#FFFFFF">Rust (unsafe_code=forbid)</tspan> · <tspan fill="#FFFFFF">C++20</tspan> · <tspan fill="#FFFFFF">Go</tspan> · <tspan fill="#FFFFFF">WASM/WASI</tspan> · <tspan fill="#FFFFFF">K8s</tspan></text>
+    </g>
+
+    <!-- Tech & Anime Pills -->
+    <g transform="translate(76 286)" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="114" height="28" rx="8" fill="#7C3AED" fill-opacity="0.22" stroke="#A78BFA" stroke-opacity="0.5"/>
+      <text x="14" y="18" fill="#DDD6FE">🦀 Pure Rust</text>
+
+      <rect x="126" y="0" width="142" height="28" rx="8" fill="#06B6D4" fill-opacity="0.18" stroke="#22D3EE" stroke-opacity="0.5"/>
+      <text x="140" y="18" fill="#A5F3FC">⚡ Sub-ms P99</text>
+
+      <rect x="280" y="0" width="148" height="28" rx="8" fill="#10B981" fill-opacity="0.18" stroke="#34D399" stroke-opacity="0.5"/>
+      <text x="294" y="18" fill="#A7F3D0">🔒 ACID &amp; Raft</text>
+
+      <rect x="440" y="0" width="148" height="28" rx="8" fill="#EC4899" fill-opacity="0.18" stroke="#F472B6" stroke-opacity="0.5"/>
+      <text x="454" y="18" fill="#FBCFE8">⚔️ Otaku · Dev</text>
+    </g>
+  </g>
+</svg>

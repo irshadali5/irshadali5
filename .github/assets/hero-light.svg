@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <title id="title">Irshad Ali — Systems Architect &amp; AI Infrastructure Engineer</title>
+  <desc id="desc">Light mode cyberpunk anime themed GitHub profile banner for Irshad Ali.</desc>
+
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.52" stop-color="#EEF2FF"/>
+      <stop offset="1" stop-color="#ECFEFF"/>
+    </linearGradient>
+
+    <linearGradient id="accentLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.5" stop-color="#0891B2"/>
+      <stop offset="1" stop-color="#059669"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        values="-0.35 0; 0.35 0; -0.35 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="nameLight" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+
+    <linearGradient id="bladeLight" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#0891B2" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <radialGradient id="auraALight">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraBLight">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="gridLight" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#64748B" stroke-opacity="0.1" stroke-width="1"/>
+    </pattern>
+
+    <filter id="softLight" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="20" flood-color="#0F172A" flood-opacity="0.1"/>
+    </filter>
+    <filter id="glowLight" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="roundLight"><rect width="1280" height="400" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#roundLight)">
+    <rect width="1280" height="400" fill="url(#bgLight)"/>
+    <rect width="1280" height="400" fill="url(#gridLight)"/>
+
+    <circle cx="140" cy="50" r="300" fill="url(#auraALight)">
+      <animate attributeName="r" values="295;340;295" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="210" r="300" fill="url(#auraBLight)">
+      <animate attributeName="r" values="290;340;290" dur="13s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Anime Cyber-HUD Ring Behind Character -->
+    <g transform="translate(1055 205)">
+      <circle r="138" fill="none" stroke="#7C3AED" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="10 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="116" fill="none" stroke="#0891B2" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="42 14 8 14">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Anime Cyber-Ronin Silhouette -->
+    <g transform="translate(915 44)">
+      <path d="M235 288 L335 32 L342 35 L245 294 Z" fill="url(#bladeLight)" filter="url(#glowLight)"/>
+      <path d="M224 286 L254 298" stroke="#7C3AED" stroke-width="4" stroke-linecap="round"/>
+
+      <path d="M98 205 C62 238, 22 252, -8 248 C28 270, 74 276, 114 258 L138 356 L228 356 L236 254 C258 260, 286 250, 304 232 C276 230, 250 218, 226 196 Z"
+            fill="#1E1B4B" stroke="#7C3AED" stroke-opacity="0.5" stroke-width="1.5"/>
+
+      <path d="M104 198 L136 164 L198 164 L232 198 L216 252 L118 252 Z"
+            fill="#0F172A" stroke="#0891B2" stroke-opacity="0.5" stroke-width="1.2"/>
+      <path d="M138 172 L168 206 L198 172" fill="none" stroke="#38BDF8" stroke-width="2"/>
+
+      <path d="M114 148 C110 88, 138 42, 174 42 C210 42, 232 82, 226 146 L210 170 L128 170 Z"
+            fill="#0F172A" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1.5"/>
+      <path d="M128 106 L142 74 L152 104 L168 68 L178 104 L196 78 L206 108 L218 92 L214 124 L132 124 Z"
+            fill="#020617"/>
+
+      <g filter="url(#glowLight)">
+        <path d="M142 122 L166 126 L162 132 L144 129 Z" fill="#22D3EE"/>
+        <path d="M198 122 L174 126 L178 132 L196 129 Z" fill="#22D3EE"/>
+        <path d="M196 126 Q226 120 250 106" fill="none" stroke="#0891B2" stroke-width="1.8" stroke-opacity="0.8"/>
+      </g>
+
+      <g transform="translate(18 42)">
+        <rect x="0" y="0" width="154" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.9" stroke="#0891B2" stroke-opacity="0.4"/>
+        <text x="12" y="17" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="600" fill="#0E7490" letter-spacing="0.8">SYS // 影のアーキテクト</text>
+      </g>
+    </g>
+
+    <!-- Main Glassmorphic Card (Left) -->
+    <g filter="url(#softLight)">
+      <rect x="44" y="42" width="760" height="316" rx="22" fill="#FFFFFF" fill-opacity="0.9" stroke="#CBD5E1" stroke-width="1.2"/>
+    </g>
+    <rect x="44" y="42" width="760" height="3.5" rx="2" fill="url(#accentLight)"/>
+
+    <!-- Window Dots & Header -->
+    <circle cx="76" cy="74" r="5.5" fill="#F43F5E"/>
+    <circle cx="96" cy="74" r="5.5" fill="#F59E0B"/>
+    <circle cx="116" cy="74" r="5.5" fill="#10B981"/>
+    <text x="138" y="78" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" fill="#64748B">irshad@hyperion:~/systems — zsh</text>
+
+    <!-- Status Pill -->
+    <g transform="translate(566 60)">
+      <rect width="212" height="26" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-opacity="0.45"/>
+      <circle cx="16" cy="13" r="4" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="28" y="17" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="600" fill="#047857">LEVEL 99 · SYSTEMS ONLINE</text>
+    </g>
+
+    <!-- Name & Role -->
+    <text x="74" y="146" font-size="52" font-weight="800" fill="url(#nameLight)" letter-spacing="-1.2">Irshad Ali</text>
+    <text x="76" y="178" font-family="JetBrains Mono, ui-monospace, monospace" font-size="16" font-weight="600" fill="#0891B2">
+      Systems Architect · Rust &amp; C++ · Distributed Storage &amp; AI Infra
+    </text>
+
+    <line x1="76" y1="198" x2="774" y2="198" stroke="#E2E8F0"/>
+
+    <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5">
+      <text x="76" y="228" fill="#7C3AED">❯</text>
+      <text x="96" y="228" fill="#334155">Building <tspan fill="#059669" font-weight="600">MVCC SQL engines</tspan>, <tspan fill="#0891B2" font-weight="600">Raft clusters</tspan> &amp; <tspan fill="#DB2777" font-weight="600">zero-copy io_uring</tspan> proxies</text>
+
+      <text x="76" y="256" fill="#7C3AED">❯</text>
+      <text x="96" y="256" fill="#475569">Core Stack: <tspan fill="#0F172A" font-weight="600">Rust (unsafe_code=forbid)</tspan> · <tspan fill="#0F172A" font-weight="600">C++20</tspan> · <tspan fill="#0F172A" font-weight="600">Go</tspan> · <tspan fill="#0F172A" font-weight="600">WASM/WASI</tspan> · <tspan fill="#0F172A" font-weight="600">K8s</tspan></text>
+    </g>
+
+    <g transform="translate(76 286)" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="114" height="28" rx="8" fill="#F5F3FF" stroke="#8B5CF6" stroke-opacity="0.4"/>
+      <text x="14" y="18" fill="#5B21B6">🦀 Pure Rust</text>
+
+      <rect x="126" y="0" width="142" height="28" rx="8" fill="#ECFEFF" stroke="#06B6D4" stroke-opacity="0.4"/>
+      <text x="140" y="18" fill="#0E7490">⚡ Sub-ms P99</text>
+
+      <rect x="280" y="0" width="148" height="28" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="294" y="18" fill="#047857">🔒 ACID &amp; Raft</text>
+
+      <rect x="440" y="0" width="148" height="28" rx="8" fill="#FDF2F8" stroke="#EC4899" stroke-opacity="0.4"/>
+      <text x="454" y="18" fill="#9D174D">⚔️ Otaku · Dev</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220" role="img" aria-labelledby="title desc" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace">
+  <title id="title">System Status — Irshad Ali</title>
+  <desc id="desc">Anime cyberpunk system status card showing core engineering stats and quote.</desc>
+
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B16"/>
+      <stop offset="1" stop-color="#0F1026"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.55" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect width="1280" height="220" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1280" height="220" fill="url(#cardBg)" stroke="#7C3AED" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="0" y="0" width="1280" height="3" fill="url(#barGrad)"/>
+
+    <!-- Left: System Quest / Anime Quote -->
+    <text x="36" y="42" font-size="13" font-weight="700" fill="#22D3EE" letter-spacing="1.5">[ SYSTEM NOTIFICATION // システム通知 ]</text>
+    <text x="36" y="76" font-size="18" font-weight="700" fill="#F8FAFC" font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+      "Arise. Build systems that never flinch under 1M+ RPS."
+    </text>
+    <text x="36" y="106" font-size="13" fill="#94A3B8">CLASS      : Principal Systems Architect &amp; Shadow Debugger</text>
+    <text x="36" y="130" font-size="13" fill="#94A3B8">REALM      : Distributed Consensus · MVCC Engines · Linux io_uring</text>
+    <text x="36" y="154" font-size="13" fill="#94A3B8">INVOCATION : cargo build --release --all-features</text>
+    <text x="36" y="186" font-size="12" fill="#A78BFA">⚔️ Currently watching: Solo Leveling · Ghost in the Shell · Steins;Gate</text>
+
+    <!-- Vertical Divider -->
+    <line x1="720" y1="28" x2="720" y2="192" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+    <!-- Right: Skill Bars -->
+    <text x="752" y="42" font-size="13" font-weight="700" fill="#A78BFA" letter-spacing="1.5">[ ATTRIBUTES // ステータス ]</text>
+
+    <!-- Rust & Safety -->
+    <text x="752" y="74" font-size="12.5" fill="#E2E8F0">Rust &amp; Safety</text>
+    <rect x="910" y="62" width="280" height="10" rx="5" fill="#1E293B"/>
+    <rect x="910" y="62" width="268" height="10" rx="5" fill="url(#barGrad)"/>
+    <text x="1204" y="72" font-size="12" fill="#34D399">96%</text>
+
+    <!-- SQL & MVCC -->
+    <text x="752" y="104" font-size="12.5" fill="#E2E8F0">SQL / MVCC Engines</text>
+    <rect x="910" y="92" width="280" height="10" rx="5" fill="#1E293B"/>
+    <rect x="910" y="92" width="266" height="10" rx="5" fill="url(#barGrad)"/>
+    <text x="1204" y="102" font-size="12" fill="#34D399">95%</text>
+
+    <!-- Linux & io_uring -->
+    <text x="752" y="134" font-size="12.5" fill="#E2E8F0">Linux / io_uring</text>
+    <rect x="910" y="122" width="280" height="10" rx="5" fill="#1E293B"/>
+    <rect x="910" y="122" width="258" height="10" rx="5" fill="url(#barGrad)"/>
+    <text x="1204" y="132" font-size="12" fill="#22D3EE">92%</text>
+
+    <!-- C++20 & SIMD -->
+    <text x="752" y="164" font-size="12.5" fill="#E2E8F0">C++20 / SIMD</text>
+    <rect x="910" y="152" width="280" height="10" rx="5" fill="#1E293B"/>
+    <rect x="910" y="152" width="246" height="10" rx="5" fill="url(#barGrad)"/>
+    <text x="1204" y="162" font-size="12" fill="#22D3EE">88%</text>
+
+    <!-- AI & Vector Search -->
+    <text x="752" y="194" font-size="12.5" fill="#E2E8F0">AI / Vector Search</text>
+    <rect x="910" y="182" width="280" height="10" rx="5" fill="#1E293B"/>
+    <rect x="910" y="182" width="252" height="10" rx="5" fill="url(#barGrad)"/>
+    <text x="1204" y="192" font-size="12" fill="#A78BFA">90%</text>
+  </g>
+</svg>
